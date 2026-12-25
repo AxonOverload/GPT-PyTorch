@@ -8,6 +8,6 @@ A decoder-only Transformer implemented in PyTorch, exploring model architecture,
 
 - GPT Architecture [`GPT.py`](GPT.py): Transformer architecture and core components.
 
-- KV Caching [`Kv_Caching.py`](Kv_Caching.py): Key-value caching for efficient autoregressive decoding, including prompt prefill and incremental generation.
+- KV Caching [`KV_Caching.py`](KV_Caching.py): Key-value caching for efficient autoregressive decoding, including prompt prefill and incremental generation.
 
 - Sampling [`Top_k.py`](Top_k.py): Temperature scaling and top-k sampling for token generation.
